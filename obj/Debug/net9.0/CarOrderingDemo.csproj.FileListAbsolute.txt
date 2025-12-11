@@ -1,0 +1,14 @@
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/bin/Debug/net9.0/CarOrderingDemo
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/bin/Debug/net9.0/CarOrderingDemo.deps.json
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/bin/Debug/net9.0/CarOrderingDemo.runtimeconfig.json
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/bin/Debug/net9.0/CarOrderingDemo.dll
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/bin/Debug/net9.0/CarOrderingDemo.pdb
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.AssemblyInfoInputs.cache
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.AssemblyInfo.cs
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.csproj.CoreCompileInputs.cache
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.dll
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/refint/CarOrderingDemo.dll
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.pdb
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/CarOrderingDemo.genruntimeconfig.cache
+/Users/daniilbologan/Desktop/prj1/CarOrderingDemo/obj/Debug/net9.0/ref/CarOrderingDemo.dll
